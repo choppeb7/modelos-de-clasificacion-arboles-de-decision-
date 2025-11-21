@@ -1,0 +1,241 @@
+,year,home_team,month,day,attend,day_of_week,opponent,temp,skies,day_night,cap,shirt,fireworks,bobblehead,hum>average,attend_inc,attend_thousands
+71,2012,Baltimore Orioles,SEP,12,18253.0,Wednesday,Tampa Bay Rays,77,Clear,Night,NO,NO,NO,NO,NO,1573.0,18.0
+72,2012,Baltimore Orioles,SEP,13,17591.0,Thursday,Tampa Bay Rays,76,Clear,Day,NO,YES,NO,NO,NO,-662.0,18.0
+73,2012,Baltimore Orioles,SEP,24,21710.0,Monday,Toronto Blue Jays,65,Clear,Night,NO,NO,NO,NO,NO,4119.0,22.0
+74,2012,Baltimore Orioles,SEP,25,21144.0,Tuesday,Toronto Blue Jays,72,Clear,Night,NO,NO,NO,NO,YES,-566.0,21.0
+75,2012,Baltimore Orioles,SEP,26,18559.0,Wednesday,Toronto Blue Jays,81,Cloudy,Night,NO,NO,NO,NO,NO,-2585.0,19.0
+76,2012,Baltimore Orioles,SEP,28,23463.0,Friday,Boston Red Sox,72,Cloudy,Night,NO,NO,YES,NO,NO,4904.0,23.0
+77,2012,Baltimore Orioles,SEP,29,32418.0,Saturday,Boston Red Sox,65,Cloudy,Night,NO,NO,NO,NO,YES,8955.0,32.0
+78,2012,Baltimore Orioles,SEP,30,28880.0,Sunday,Boston Red Sox,66,Cloudy,Day,NO,NO,NO,YES,YES,-3538.0,29.0
+152,2012,Boston Red Sox,SEP,11,26206.0,Tuesday,New York Yankees,73,Cloudy,Night,NO,NO,NO,NO,YES,148.0,26.0
+153,2012,Boston Red Sox,SEP,12,26061.0,Wednesday,New York Yankees,68,Clear,Night,NO,NO,NO,NO,YES,-145.0,26.0
+154,2012,Boston Red Sox,SEP,13,26694.0,Thursday,New York Yankees,79,Cloudy,Night,NO,NO,NO,NO,NO,633.0,27.0
+155,2012,Boston Red Sox,SEP,21,26412.0,Friday,Baltimore Orioles,60,Cloudy,Night,NO,NO,NO,NO,YES,-282.0,26.0
+156,2012,Boston Red Sox,SEP,22,26299.0,Saturday,Baltimore Orioles,63,Cloudy,Day,NO,NO,NO,NO,NO,-113.0,26.0
+157,2012,Boston Red Sox,SEP,23,26117.0,Sunday,Baltimore Orioles,70,Cloudy,Day,NO,NO,NO,NO,NO,-182.0,26.0
+158,2012,Boston Red Sox,SEP,25,25932.0,Tuesday,Tampa Bay Rays,66,Cloudy,Night,NO,NO,NO,NO,NO,-185.0,26.0
+159,2012,Boston Red Sox,SEP,26,26073.0,Wednesday,Tampa Bay Rays,71,Cloudy,Night,NO,NO,NO,NO,YES,141.0,26.0
+233,2012,Chicago White Sox,SEP,17,20391.0,Monday,Detroit Tigers,81,Cloudy,Day,NO,NO,NO,NO,NO,-1076.0,20.0
+234,2012,Chicago White Sox,SEP,24,14144.0,Monday,Cleveland Indians,66,Clear,Night,NO,NO,NO,NO,NO,-6247.0,14.0
+235,2012,Chicago White Sox,SEP,25,9658.0,Tuesday,Cleveland Indians,78,Cloudy,Day,NO,NO,NO,NO,YES,-4486.0,10.0
+236,2012,Chicago White Sox,SEP,26,14116.0,Wednesday,Cleveland Indians,57,Clear,Night,NO,NO,NO,NO,YES,4458.0,14.0
+237,2012,Chicago White Sox,SEP,27,13041.0,Thursday,Tampa Bay Rays,60,Cloudy,Night,NO,NO,NO,NO,,-1075.0,13.0
+238,2012,Chicago White Sox,SEP,28,17685.0,Friday,Tampa Bay Rays,64,Clear,Night,NO,NO,YES,NO,NO,4644.0,18.0
+239,2012,Chicago White Sox,SEP,29,18591.0,Saturday,Tampa Bay Rays,78,Clear,Day,NO,NO,NO,NO,NO,906.0,19.0
+240,2012,Chicago White Sox,SEP,30,18782.0,Sunday,Tampa Bay Rays,64,Cloudy,Day,NO,NO,NO,NO,YES,191.0,19.0
+314,2012,Cleveland Indians,SEP,19,9463.0,Wednesday,Minnesota Twins,62,Clear,Night,NO,NO,NO,NO,YES,2224.0,9.0
+315,2012,Cleveland Indians,SEP,20,8632.0,Thursday,Minnesota Twins,64,Cloudy,Day,NO,NO,NO,NO,NO,-831.0,9.0
+316,2012,Cleveland Indians,SEP,28,10395.0,Friday,Kansas City Royals,62,Clear,Night,NO,NO,NO,NO,NO,1763.0,10.0
+317,2012,Cleveland Indians,SEP,29,11976.0,Saturday,Kansas City Royals,63,Cloudy,Night,NO,NO,NO,NO,NO,1581.0,12.0
+318,2012,Cleveland Indians,SEP,30,12669.0,Sunday,Kansas City Royals,56,Cloudy,Day,NO,NO,NO,NO,NO,693.0,13.0
+319,2012,Cleveland Indians,OCT,1,10329.0,Monday,Chicago White Sox,61,Cloudy,Night,NO,NO,NO,NO,NO,-2340.0,10.0
+320,2012,Cleveland Indians,OCT,2,7010.0,Tuesday,Chicago White Sox,64,Cloudy,Night,NO,NO,NO,NO,YES,-3319.0,7.0
+321,2012,Cleveland Indians,OCT,3,12665.0,Wednesday,Chicago White Sox,64,Cloudy,Night,NO,NO,NO,NO,YES,5655.0,13.0
+395,2012,Detroit Tigers,SEP,20,24244.0,Thursday,Oakland Athletics,54,Cloudy,Day,NO,NO,NO,NO,YES,3430.0,24.0
+396,2012,Detroit Tigers,SEP,22,28410.0,Saturday,Minnesota Twins,58,Cloudy,Day,NO,NO,NO,NO,YES,4166.0,28.0
+397,2012,Detroit Tigers,SEP,23,28307.0,Sunday,Minnesota Twins,55,Cloudy,Day,NO,YES,NO,NO,YES,-103.0,28.0
+398,2012,Detroit Tigers,SEP,23,27887.0,Sunday,Minnesota Twins,56,Cloudy,Night,NO,NO,NO,NO,YES,-420.0,28.0
+399,2012,Detroit Tigers,SEP,24,22065.0,Monday,Kansas City Royals,63,Clear,Night,NO,NO,NO,NO,NO,-5822.0,22.0
+400,2012,Detroit Tigers,SEP,25,20334.0,Tuesday,Kansas City Royals,68,Cloudy,Night,NO,NO,NO,NO,YES,-1731.0,20.0
+401,2012,Detroit Tigers,SEP,26,22652.0,Wednesday,Kansas City Royals,63,Cloudy,Night,NO,NO,NO,NO,YES,2318.0,23.0
+402,2012,Detroit Tigers,SEP,27,23113.0,Thursday,Kansas City Royals,59,Cloudy,Day,NO,NO,NO,NO,NO,461.0,23.0
+476,2012,Houston Astros,SEP,15,14293.0,Saturday,Philadelphia Phillies,73,Dome,Night,NO,YES,NO,NO,NO,2019.0,14.0
+477,2012,Houston Astros,SEP,16,12207.0,Sunday,Philadelphia Phillies,73,Dome,Day,NO,NO,NO,NO,YES,-2086.0,12.0
+478,2012,Houston Astros,SEP,21,11965.0,Friday,Pittsburgh Pirates,84,Clear,Night,NO,YES,YES,NO,NO,-242.0,12.0
+479,2012,Houston Astros,SEP,22,12030.0,Saturday,Pittsburgh Pirates,73,Dome,Night,NO,YES,NO,NO,YES,65.0,12.0
+480,2012,Houston Astros,SEP,23,10645.0,Sunday,Pittsburgh Pirates,73,Dome,Day,NO,YES,NO,NO,YES,-1385.0,11.0
+481,2012,Houston Astros,SEP,24,8809.0,Monday,St. Louis Cardinals,73,Dome,Night,NO,NO,NO,NO,NO,-1836.0,9.0
+482,2012,Houston Astros,SEP,25,11860.0,Tuesday,St. Louis Cardinals,73,Dome,Night,NO,NO,NO,NO,NO,3051.0,12.0
+483,2012,Houston Astros,SEP,26,13098.0,Wednesday,St. Louis Cardinals,73,Dome,Night,NO,NO,NO,NO,NO,1238.0,13.0
+556,2012,Kansas City Royals,SEP,19,10584.0,Wednesday,Chicago White Sox,79,Cloudy,Night,NO,NO,NO,NO,YES,490.0,11.0
+557,2012,Kansas City Royals,SEP,20,10297.0,Thursday,Chicago White Sox,73,Clear,Night,NO,NO,NO,NO,NO,-287.0,10.0
+558,2012,Kansas City Royals,SEP,21,15963.0,Friday,Cleveland Indians,75,Clear,Night,NO,NO,YES,NO,YES,5666.0,16.0
+559,2012,Kansas City Royals,SEP,22,17013.0,Saturday,Cleveland Indians,66,Clear,Night,NO,NO,NO,NO,YES,1050.0,17.0
+560,2012,Kansas City Royals,SEP,23,16072.0,Sunday,Cleveland Indians,65,Clear,Day,NO,NO,NO,NO,NO,-941.0,16.0
+561,2012,Kansas City Royals,OCT,1,10718.0,Monday,Detroit Tigers,71,Cloudy,Night,NO,NO,NO,NO,YES,-5354.0,11.0
+562,2012,Kansas City Royals,OCT,2,9998.0,Tuesday,Detroit Tigers,74,Clear,Night,NO,NO,NO,NO,NO,-720.0,10.0
+563,2012,Kansas City Royals,OCT,3,21268.0,Wednesday,Detroit Tigers,72,Clear,Night,NO,NO,NO,NO,NO,11270.0,21.0
+637,2012,Los Angeles Angels,SEP,19,25965.0,Wednesday,Texas Rangers,78,Clear,Night,NO,NO,NO,NO,,101.0,26.0
+638,2012,Los Angeles Angels,SEP,20,26744.0,Thursday,Texas Rangers,81,Clear,Night,NO,NO,NO,NO,NO,779.0,27.0
+639,2012,Los Angeles Angels,SEP,21,27528.0,Friday,Chicago White Sox,82,Cloudy,Night,NO,NO,YES,NO,YES,784.0,28.0
+640,2012,Los Angeles Angels,SEP,22,29008.0,Saturday,Chicago White Sox,86,Cloudy,Night,NO,NO,NO,NO,YES,1480.0,29.0
+641,2012,Los Angeles Angels,SEP,23,25582.0,Sunday,Chicago White Sox,94,Clear,Day,NO,NO,NO,NO,NO,-3426.0,26.0
+642,2012,Los Angeles Angels,SEP,25,26977.0,Tuesday,Seattle Mariners,69,Clear,Night,NO,NO,NO,NO,NO,1395.0,27.0
+643,2012,Los Angeles Angels,SEP,26,26541.0,Wednesday,Seattle Mariners,71,Clear,Night,NO,NO,NO,NO,NO,-436.0,27.0
+644,2012,Los Angeles Angels,SEP,27,26164.0,Thursday,Seattle Mariners,81,Clear,Day,NO,NO,NO,NO,YES,-377.0,26.0
+718,2012,Minnesota Twins,SEP,15,25416.0,Saturday,Chicago White Sox,71,Clear,Day,NO,NO,NO,NO,YES,3906.0,25.0
+719,2012,Minnesota Twins,SEP,16,22205.0,Sunday,Chicago White Sox,73,Clear,Day,NO,NO,NO,NO,YES,-3211.0,22.0
+720,2012,Minnesota Twins,SEP,24,23604.0,Monday,New York Yankees,75,Clear,Night,NO,NO,NO,NO,NO,1399.0,24.0
+721,2012,Minnesota Twins,SEP,25,23342.0,Tuesday,New York Yankees,64,Cloudy,Night,NO,NO,NO,NO,NO,-262.0,23.0
+722,2012,Minnesota Twins,SEP,26,23276.0,Wednesday,New York Yankees,59,Clear,Day,NO,NO,NO,NO,NO,-66.0,23.0
+723,2012,Minnesota Twins,SEP,28,21220.0,Friday,Detroit Tigers,74,Cloudy,Night,NO,NO,NO,NO,YES,-2056.0,21.0
+724,2012,Minnesota Twins,SEP,29,22987.0,Saturday,Detroit Tigers,80,Clear,Day,NO,NO,NO,NO,NO,1767.0,23.0
+725,2012,Minnesota Twins,SEP,30,22788.0,Sunday,Detroit Tigers,70,Cloudy,Day,NO,NO,NO,NO,NO,-199.0,23.0
+799,2012,New York Yankees,SEP,19,27998.0,Wednesday,Toronto Blue Jays,67,Cloudy,Night,NO,NO,NO,YES,YES,97.0,28.0
+800,2012,New York Yankees,SEP,20,28358.0,Thursday,Toronto Blue Jays,65,Cloudy,Night,NO,NO,NO,NO,YES,360.0,28.0
+801,2012,New York Yankees,SEP,21,28531.0,Friday,Oakland Athletics,68,Clear,Night,NO,NO,NO,NO,NO,173.0,29.0
+802,2012,New York Yankees,SEP,22,30818.0,Saturday,Oakland Athletics,75,Cloudy,Day,NO,NO,NO,NO,YES,2287.0,31.0
+803,2012,New York Yankees,SEP,23,30707.0,Sunday,Oakland Athletics,67,Clear,Day,NO,NO,NO,NO,NO,-111.0,31.0
+804,2012,New York Yankees,OCT,1,31835.0,Monday,Boston Red Sox,71,Cloudy,Night,NO,NO,NO,NO,NO,1128.0,32.0
+805,2012,New York Yankees,OCT,2,29095.0,Tuesday,Boston Red Sox,62,Rainy,Night,NO,NO,NO,NO,NO,-2740.0,29.0
+806,2012,New York Yankees,OCT,3,33175.0,Wednesday,Boston Red Sox,69,Cloudy,Night,NO,NO,NO,NO,YES,4080.0,33.0
+878,2012,Oakland Athletics,SEP,15,14239.0,Saturday,Baltimore Orioles,64,Clear,Night,NO,NO,NO,NO,YES,-10308.0,14.0
+879,2012,Oakland Athletics,SEP,16,14377.0,Sunday,Baltimore Orioles,62,Cloudy,Day,NO,NO,NO,NO,NO,138.0,14.0
+880,2012,Oakland Athletics,SEP,28,11463.0,Friday,Seattle Mariners,61,Clear,Night,NO,NO,NO,NO,NO,-2914.0,11.0
+881,2012,Oakland Athletics,SEP,29,15062.0,Saturday,Seattle Mariners,65,Clear,Day,NO,NO,NO,NO,NO,3599.0,15.0
+882,2012,Oakland Athletics,SEP,30,14740.0,Sunday,Seattle Mariners,73,Clear,Day,NO,NO,NO,NO,YES,-322.0,15.0
+883,2012,Oakland Athletics,OCT,1,14813.0,Monday,Texas Rangers,82,Clear,Night,NO,NO,NO,NO,NO,73.0,15.0
+884,2012,Oakland Athletics,OCT,2,21462.0,Tuesday,Texas Rangers,87,Clear,Night,NO,NO,NO,NO,NO,6649.0,21.0
+885,2012,Oakland Athletics,OCT,3,25247.0,Wednesday,Texas Rangers,75,Clear,Day,NO,NO,NO,NO,NO,3785.0,25.0
+959,2012,Seattle Mariners,SEP,18,8826.0,Tuesday,Baltimore Orioles,70,Clear,Night,NO,NO,NO,NO,NO,-299.0,9.0
+960,2012,Seattle Mariners,SEP,19,9801.0,Wednesday,Baltimore Orioles,67,Clear,Night,NO,NO,NO,NO,YES,975.0,10.0
+961,2012,Seattle Mariners,SEP,21,12525.0,Friday,Texas Rangers,60,Dome,Night,NO,NO,NO,NO,NO,2724.0,13.0
+962,2012,Seattle Mariners,SEP,22,12370.0,Saturday,Texas Rangers,67,Clear,Night,NO,NO,NO,NO,YES,-155.0,12.0
+963,2012,Seattle Mariners,SEP,23,13317.0,Sunday,Texas Rangers,60,Clear,Day,NO,NO,NO,NO,YES,947.0,13.0
+964,2012,Seattle Mariners,OCT,1,9774.0,Monday,Los Angeles Angels,67,Cloudy,Night,NO,NO,NO,NO,YES,-3543.0,10.0
+965,2012,Seattle Mariners,OCT,2,10047.0,Tuesday,Los Angeles Angels,57,Clear,Night,NO,NO,NO,NO,YES,273.0,10.0
+966,2012,Seattle Mariners,OCT,3,10930.0,Wednesday,Los Angeles Angels,64,Clear,Night,NO,NO,NO,NO,YES,883.0,11.0
+1040,2012,Tampa Bay Rays,SEP,19,8896.0,Wednesday,Boston Red Sox,72,Dome,Night,NO,NO,NO,NO,YES,845.0,9.0
+1041,2012,Tampa Bay Rays,SEP,20,9074.0,Thursday,Boston Red Sox,72,Dome,Night,NO,NO,NO,NO,NO,178.0,9.0
+1042,2012,Tampa Bay Rays,SEP,21,9931.0,Friday,Toronto Blue Jays,72,Dome,Night,NO,YES,NO,NO,NO,857.0,10.0
+1043,2012,Tampa Bay Rays,SEP,22,10989.0,Saturday,Toronto Blue Jays,72,Dome,Night,NO,NO,NO,NO,YES,1058.0,11.0
+1044,2012,Tampa Bay Rays,SEP,23,13290.0,Sunday,Toronto Blue Jays,72,Dome,Day,NO,NO,NO,YES,NO,2301.0,13.0
+1045,2012,Tampa Bay Rays,OCT,1,9566.0,Monday,Baltimore Orioles,72,Dome,Night,NO,NO,NO,NO,YES,-3724.0,10.0
+1046,2012,Tampa Bay Rays,OCT,2,9422.0,Tuesday,Baltimore Orioles,72,Dome,Night,NO,NO,NO,NO,NO,-144.0,9.0
+1047,2012,Tampa Bay Rays,OCT,3,12536.0,Wednesday,Baltimore Orioles,72,Dome,Night,NO,NO,NO,NO,NO,3114.0,13.0
+1121,2012,Texas Rangers,SEP,16,32150.0,Sunday,Seattle Mariners,68,Rainy,Day,NO,NO,NO,NO,YES,-937.0,32.0
+1122,2012,Texas Rangers,SEP,24,30131.0,Monday,Oakland Athletics,91,Cloudy,Night,NO,NO,NO,NO,YES,-2019.0,30.0
+1123,2012,Texas Rangers,SEP,25,30712.0,Tuesday,Oakland Athletics,90,Clear,Night,NO,NO,NO,NO,NO,581.0,31.0
+1124,2012,Texas Rangers,SEP,26,32682.0,Wednesday,Oakland Athletics,89,Clear,Night,NO,NO,NO,NO,NO,1970.0,33.0
+1125,2012,Texas Rangers,SEP,27,30657.0,Thursday,Oakland Athletics,86,Cloudy,Day,NO,NO,NO,NO,NO,-2025.0,31.0
+1126,2012,Texas Rangers,SEP,28,32663.0,Friday,Los Angeles Angels,77,Cloudy,Night,NO,NO,YES,NO,YES,2006.0,33.0
+1127,2012,Texas Rangers,SEP,30,32699.0,Sunday,Los Angeles Angels,66,Cloudy,Day,NO,NO,NO,NO,YES,36.0,33.0
+1128,2012,Texas Rangers,SEP,30,33662.0,Sunday,Los Angeles Angels,71,Cloudy,Night,NO,NO,NO,NO,YES,963.0,34.0
+1202,2012,Toronto Blue Jays,SEP,16,15189.0,Sunday,Boston Red Sox,63,Clear,Day,NO,NO,NO,NO,,-3939.0,15.0
+1203,2012,Toronto Blue Jays,SEP,27,16142.0,Thursday,New York Yankees,68,Dome,Night,NO,NO,NO,NO,NO,953.0,16.0
+1204,2012,Toronto Blue Jays,SEP,28,18050.0,Friday,New York Yankees,55,Cloudy,Night,NO,NO,NO,NO,NO,1908.0,18.0
+1205,2012,Toronto Blue Jays,SEP,29,25297.0,Saturday,New York Yankees,59,Cloudy,Day,NO,YES,NO,NO,YES,7247.0,25.0
+1206,2012,Toronto Blue Jays,SEP,30,21993.0,Sunday,New York Yankees,68,Dome,Day,NO,YES,NO,NO,NO,-3304.0,22.0
+1207,2012,Toronto Blue Jays,OCT,1,8651.0,Monday,Minnesota Twins,68,Dome,Night,NO,NO,NO,NO,YES,-13342.0,9.0
+1208,2012,Toronto Blue Jays,OCT,2,9751.0,Tuesday,Minnesota Twins,68,Dome,Night,NO,NO,NO,NO,NO,1100.0,10.0
+1209,2012,Toronto Blue Jays,OCT,3,13838.0,Wednesday,Minnesota Twins,68,Dome,Night,NO,NO,NO,NO,,4087.0,14.0
+1283,2012,Arizona Diamondbacks,SEP,19,14709.0,Wednesday,San Diego Padres,104,Clear,Night,NO,NO,NO,NO,YES,141.0,15.0
+1284,2012,Arizona Diamondbacks,SEP,20,12475.0,Thursday,San Diego Padres,73,Dome,Day,NO,NO,NO,NO,YES,-2234.0,12.0
+1285,2012,Arizona Diamondbacks,SEP,28,19924.0,Friday,Chicago Cubs,98,Clear,Night,NO,NO,NO,NO,YES,7449.0,20.0
+1286,2012,Arizona Diamondbacks,SEP,29,20359.0,Saturday,Chicago Cubs,75,Dome,Night,NO,NO,NO,NO,NO,435.0,20.0
+1287,2012,Arizona Diamondbacks,SEP,30,24874.0,Sunday,Chicago Cubs,73,Dome,Day,NO,YES,NO,NO,YES,4515.0,25.0
+1288,2012,Arizona Diamondbacks,OCT,1,16886.0,Monday,Colorado Rockies,99,Clear,Night,NO,NO,NO,NO,YES,-7988.0,17.0
+1289,2012,Arizona Diamondbacks,OCT,2,15726.0,Tuesday,Colorado Rockies,100,Clear,Night,NO,NO,NO,NO,YES,-1160.0,16.0
+1290,2012,Arizona Diamondbacks,OCT,3,17041.0,Wednesday,Colorado Rockies,74,Dome,Night,NO,NO,NO,NO,NO,1315.0,17.0
+1364,2012,Atlanta Braves,SEP,15,27134.0,Saturday,Washington Nationals,84,Cloudy,Day,NO,NO,NO,NO,YES,-2124.0,27.0
+1365,2012,Atlanta Braves,SEP,16,20366.0,Sunday,Washington Nationals,79,Cloudy,Night,NO,NO,NO,NO,NO,-6768.0,20.0
+1366,2012,Atlanta Braves,SEP,25,17942.0,Tuesday,Miami Marlins,79,Cloudy,Night,NO,NO,NO,NO,NO,-2424.0,18.0
+1367,2012,Atlanta Braves,SEP,26,16394.0,Wednesday,Miami Marlins,82,Cloudy,Night,NO,NO,NO,NO,YES,-1548.0,16.0
+1368,2012,Atlanta Braves,SEP,27,19089.0,Thursday,Miami Marlins,84,Cloudy,Night,NO,NO,NO,NO,YES,2695.0,19.0
+1369,2012,Atlanta Braves,SEP,28,36337.0,Friday,New York Mets,78,Cloudy,Night,NO,NO,YES,NO,YES,17248.0,36.0
+1370,2012,Atlanta Braves,SEP,29,33817.0,Saturday,New York Mets,75,Cloudy,Night,NO,NO,NO,NO,,-2520.0,34.0
+1371,2012,Atlanta Braves,SEP,30,35444.0,Sunday,New York Mets,73,Cloudy,Day,NO,NO,NO,NO,YES,1627.0,35.0
+1445,2012,Chicago Cubs,SEP,19,21701.0,Wednesday,Cincinnati Reds,69,Cloudy,Night,NO,NO,NO,NO,YES,-1082.0,22.0
+1446,2012,Chicago Cubs,SEP,20,18124.0,Thursday,Cincinnati Reds,68,Cloudy,Day,NO,NO,NO,NO,NO,-3577.0,18.0
+1447,2012,Chicago Cubs,SEP,21,20370.0,Friday,St. Louis Cardinals,59,Rainy,Day,NO,YES,NO,NO,NO,2246.0,20.0
+1448,2012,Chicago Cubs,SEP,22,28209.0,Saturday,St. Louis Cardinals,50,Cloudy,Day,NO,NO,NO,NO,NO,7839.0,28.0
+1449,2012,Chicago Cubs,SEP,23,23348.0,Sunday,St. Louis Cardinals,57,Cloudy,Day,NO,NO,NO,NO,NO,-4861.0,23.0
+1450,2012,Chicago Cubs,OCT,1,22517.0,Monday,Houston Astros,61,Cloudy,Night,NO,NO,NO,NO,YES,-831.0,23.0
+1451,2012,Chicago Cubs,OCT,2,23218.0,Tuesday,Houston Astros,61,Clear,Night,NO,NO,NO,NO,YES,701.0,23.0
+1452,2012,Chicago Cubs,OCT,3,19324.0,Wednesday,Houston Astros,67,Cloudy,Day,NO,NO,NO,NO,NO,-3894.0,19.0
+1526,2012,Cincinnati Reds,SEP,11,13734.0,Tuesday,Pittsburgh Pirates,77,Clear,Night,NO,NO,NO,NO,YES,2130.0,14.0
+1527,2012,Cincinnati Reds,SEP,12,14842.0,Wednesday,Pittsburgh Pirates,83,Clear,Night,NO,NO,NO,NO,,1108.0,15.0
+1528,2012,Cincinnati Reds,SEP,21,24778.0,Friday,Los Angeles Dodgers,72,Cloudy,Night,NO,NO,NO,NO,NO,9936.0,25.0
+1529,2012,Cincinnati Reds,SEP,22,28782.0,Saturday,Los Angeles Dodgers,70,Cloudy,Day,NO,NO,NO,NO,YES,4004.0,29.0
+1530,2012,Cincinnati Reds,SEP,23,23052.0,Sunday,Los Angeles Dodgers,61,Cloudy,Night,NO,NO,NO,NO,YES,-5730.0,23.0
+1531,2012,Cincinnati Reds,SEP,25,12708.0,Tuesday,Milwaukee Brewers,67,Cloudy,Night,NO,NO,NO,NO,NO,-10344.0,13.0
+1532,2012,Cincinnati Reds,SEP,26,14399.0,Wednesday,Milwaukee Brewers,74,Cloudy,Night,NO,NO,NO,NO,YES,1691.0,14.0
+1533,2012,Cincinnati Reds,SEP,27,16388.0,Thursday,Milwaukee Brewers,69,Cloudy,Day,NO,NO,NO,NO,YES,1989.0,16.0
+1607,2012,Colorado Rockies,SEP,12,16927.0,Wednesday,San Francisco Giants,54,Cloudy,Night,NO,NO,NO,NO,NO,-1715.0,17.0
+1608,2012,Colorado Rockies,SEP,21,29651.0,Friday,Arizona Diamondbacks,75,Clear,Night,NO,NO,YES,NO,NO,12724.0,30.0
+1609,2012,Colorado Rockies,SEP,22,23582.0,Saturday,Arizona Diamondbacks,75,Cloudy,Night,NO,NO,NO,NO,YES,-6069.0,24.0
+1610,2012,Colorado Rockies,SEP,23,22714.0,Sunday,Arizona Diamondbacks,82,Cloudy,Day,NO,NO,NO,NO,YES,-868.0,23.0
+1611,2012,Colorado Rockies,SEP,24,15594.0,Monday,Arizona Diamondbacks,72,Cloudy,Night,NO,NO,NO,NO,YES,-7120.0,16.0
+1612,2012,Colorado Rockies,SEP,25,18662.0,Tuesday,Chicago Cubs,54,Rainy,Night,NO,NO,NO,NO,YES,3068.0,19.0
+1613,2012,Colorado Rockies,SEP,26,18940.0,Wednesday,Chicago Cubs,59,Cloudy,Night,NO,NO,NO,NO,YES,278.0,19.0
+1614,2012,Colorado Rockies,SEP,27,21202.0,Thursday,Chicago Cubs,59,Cloudy,Day,NO,NO,NO,NO,YES,2262.0,21.0
+1688,2012,Los Angeles Dodgers,SEP,15,29714.0,Saturday,St. Louis Cardinals,95,Clear,Night,NO,NO,NO,NO,YES,1597.0,30.0
+1689,2012,Los Angeles Dodgers,SEP,16,25028.0,Sunday,St. Louis Cardinals,86,Clear,Day,NO,NO,NO,NO,NO,-4686.0,25.0
+1690,2012,Los Angeles Dodgers,SEP,28,25993.0,Friday,Colorado Rockies,77,Clear,Night,NO,NO,YES,NO,YES,965.0,26.0
+1691,2012,Los Angeles Dodgers,SEP,29,28507.0,Saturday,Colorado Rockies,84,Cloudy,Night,NO,NO,NO,NO,NO,2514.0,29.0
+1692,2012,Los Angeles Dodgers,SEP,30,24925.0,Sunday,Colorado Rockies,95,Clear,Day,NO,NO,NO,NO,YES,-3582.0,25.0
+1693,2012,Los Angeles Dodgers,OCT,1,23537.0,Monday,San Francisco Giants,86,Clear,Night,NO,NO,NO,NO,YES,-1388.0,24.0
+1694,2012,Los Angeles Dodgers,OCT,2,29731.0,Tuesday,San Francisco Giants,83,Clear,Night,NO,NO,NO,NO,NO,6194.0,30.0
+1695,2012,Los Angeles Dodgers,OCT,3,23810.0,Wednesday,San Francisco Giants,82,Cloudy,Night,NO,NO,NO,NO,NO,-5921.0,24.0
+1769,2012,Miami Marlins,SEP,18,16106.0,Tuesday,Atlanta Braves,86,Cloudy,Night,NO,NO,NO,NO,NO,-210.0,16.0
+1770,2012,Miami Marlins,SEP,19,18199.0,Wednesday,Atlanta Braves,80,Dome,Night,NO,NO,NO,YES,YES,2093.0,18.0
+1771,2012,Miami Marlins,SEP,28,19741.0,Friday,Philadelphia Phillies,77,Dome,Night,NO,NO,NO,NO,YES,1542.0,20.0
+1772,2012,Miami Marlins,SEP,29,21141.0,Saturday,Philadelphia Phillies,76,Dome,Night,NO,YES,YES,NO,NO,1400.0,21.0
+1773,2012,Miami Marlins,SEP,30,19822.0,Sunday,Philadelphia Phillies,80,Dome,Day,NO,NO,NO,NO,YES,-1319.0,20.0
+1774,2012,Miami Marlins,OCT,1,17180.0,Monday,New York Mets,74,Dome,Night,NO,NO,NO,NO,YES,-2642.0,17.0
+1775,2012,Miami Marlins,OCT,2,20796.0,Tuesday,New York Mets,76,Dome,Night,NO,NO,NO,NO,NO,3616.0,21.0
+1776,2012,Miami Marlins,OCT,3,19193.0,Wednesday,New York Mets,80,Dome,Day,NO,NO,NO,NO,NO,-1603.0,19.0
+1850,2012,Milwaukee Brewers,SEP,15,26676.0,Saturday,New York Mets,74,Cloudy,Night,NO,NO,NO,NO,YES,-75.0,27.0
+1851,2012,Milwaukee Brewers,SEP,16,27074.0,Sunday,New York Mets,73,Cloudy,Day,NO,NO,NO,YES,NO,398.0,27.0
+1852,2012,Milwaukee Brewers,SEP,28,29201.0,Friday,Houston Astros,67,Dome,Night,NO,NO,NO,NO,YES,2127.0,29.0
+1853,2012,Milwaukee Brewers,SEP,29,24006.0,Saturday,Houston Astros,70,Dome,Night,NO,NO,NO,NO,NO,-5195.0,24.0
+1854,2012,Milwaukee Brewers,SEP,30,26910.0,Sunday,Houston Astros,70,Dome,Day,NO,NO,NO,NO,YES,2904.0,27.0
+1855,2012,Milwaukee Brewers,OCT,1,21279.0,Monday,San Diego Padres,68,Dome,Night,NO,NO,NO,NO,YES,-5631.0,21.0
+1856,2012,Milwaukee Brewers,OCT,2,21500.0,Tuesday,San Diego Padres,70,Dome,Night,NO,NO,NO,NO,NO,221.0,22.0
+1857,2012,Milwaukee Brewers,OCT,3,24116.0,Wednesday,San Diego Padres,68,Dome,Night,NO,NO,NO,NO,NO,2616.0,24.0
+1930,2012,New York Mets,SEP,20,14007.0,Thursday,Philadelphia Phillies,66,Cloudy,Night,NO,NO,NO,NO,NO,-1212.0,14.0
+1931,2012,New York Mets,SEP,21,17812.0,Friday,Miami Marlins,68,Cloudy,Night,NO,NO,NO,NO,,3805.0,18.0
+1932,2012,New York Mets,SEP,22,21232.0,Saturday,Miami Marlins,74,Cloudy,Day,NO,NO,NO,NO,NO,3420.0,21.0
+1933,2012,New York Mets,SEP,23,18846.0,Sunday,Miami Marlins,68,Cloudy,Day,NO,NO,NO,NO,NO,-2386.0,19.0
+1934,2012,New York Mets,SEP,24,15450.0,Monday,Pittsburgh Pirates,64,Cloudy,Night,NO,NO,NO,NO,NO,-3396.0,15.0
+1935,2012,New York Mets,SEP,25,17700.0,Tuesday,Pittsburgh Pirates,69,Cloudy,Night,NO,NO,NO,NO,NO,2250.0,18.0
+1936,2012,New York Mets,SEP,26,16023.0,Wednesday,Pittsburgh Pirates,72,Cloudy,Night,NO,NO,NO,NO,NO,-1677.0,16.0
+1937,2012,New York Mets,SEP,27,22054.0,Thursday,Pittsburgh Pirates,76,Cloudy,Day,NO,NO,NO,NO,YES,6031.0,22.0
+2011,2012,Philadelphia Phillies,SEP,11,29420.0,Tuesday,Miami Marlins,73,Cloudy,Night,NO,NO,NO,NO,YES,367.0,29.0
+2012,2012,Philadelphia Phillies,SEP,12,29525.0,Wednesday,Miami Marlins,80,Clear,Day,NO,NO,NO,NO,NO,105.0,30.0
+2013,2012,Philadelphia Phillies,SEP,21,30836.0,Friday,Atlanta Braves,76,Cloudy,Night,NO,NO,NO,NO,NO,1311.0,31.0
+2014,2012,Philadelphia Phillies,SEP,22,31764.0,Saturday,Atlanta Braves,83,Cloudy,Day,NO,NO,NO,NO,NO,928.0,32.0
+2015,2012,Philadelphia Phillies,SEP,23,30778.0,Sunday,Atlanta Braves,67,Clear,Day,NO,NO,NO,NO,NO,-986.0,31.0
+2016,2012,Philadelphia Phillies,SEP,25,29613.0,Tuesday,Washington Nationals,71,Cloudy,Night,NO,NO,NO,NO,NO,-1165.0,30.0
+2017,2012,Philadelphia Phillies,SEP,26,29008.0,Wednesday,Washington Nationals,75,Cloudy,Night,NO,NO,NO,NO,YES,-605.0,29.0
+2018,2012,Philadelphia Phillies,SEP,27,30849.0,Thursday,Washington Nationals,75,Cloudy,Night,NO,NO,NO,NO,NO,1841.0,31.0
+2091,2012,Pittsburgh Pirates,SEP,19,10736.0,Wednesday,Milwaukee Brewers,62,Cloudy,Night,NO,NO,NO,NO,NO,-108.0,11.0
+2092,2012,Pittsburgh Pirates,SEP,20,10288.0,Thursday,Milwaukee Brewers,75,Clear,Day,NO,NO,NO,NO,YES,-448.0,10.0
+2093,2012,Pittsburgh Pirates,SEP,28,24357.0,Friday,Cincinnati Reds,62,Cloudy,Night,NO,YES,NO,NO,YES,14069.0,24.0
+2094,2012,Pittsburgh Pirates,SEP,29,27036.0,Saturday,Cincinnati Reds,63,Cloudy,Night,NO,NO,YES,NO,YES,2679.0,27.0
+2095,2012,Pittsburgh Pirates,SEP,30,22970.0,Sunday,Cincinnati Reds,55,Cloudy,Day,NO,NO,NO,NO,NO,-4066.0,23.0
+2096,2012,Pittsburgh Pirates,OCT,1,10506.0,Monday,Atlanta Braves,62,Cloudy,Night,NO,NO,NO,NO,NO,-12464.0,11.0
+2097,2012,Pittsburgh Pirates,OCT,2,11009.0,Tuesday,Atlanta Braves,73,Cloudy,Night,NO,NO,NO,NO,YES,503.0,11.0
+2098,2012,Pittsburgh Pirates,OCT,3,14430.0,Wednesday,Atlanta Braves,69,Cloudy,Day,NO,NO,NO,NO,NO,3421.0,14.0
+2172,2012,San Diego Padres,SEP,15,19356.0,Saturday,Colorado Rockies,83,Clear,Night,NO,NO,NO,NO,NO,1843.0,19.0
+2173,2012,San Diego Padres,SEP,16,16064.0,Sunday,Colorado Rockies,77,Clear,Day,NO,NO,NO,NO,NO,-3292.0,16.0
+2174,2012,San Diego Padres,SEP,25,22642.0,Tuesday,Los Angeles Dodgers,66,Cloudy,Night,NO,NO,NO,NO,NO,6578.0,23.0
+2175,2012,San Diego Padres,SEP,26,17373.0,Wednesday,Los Angeles Dodgers,70,Clear,Night,NO,NO,NO,NO,,-5269.0,17.0
+2176,2012,San Diego Padres,SEP,27,22682.0,Thursday,Los Angeles Dodgers,67,Cloudy,Night,NO,NO,NO,NO,NO,5309.0,23.0
+2177,2012,San Diego Padres,SEP,28,22884.0,Friday,San Francisco Giants,70,Clear,Night,NO,NO,NO,NO,YES,202.0,23.0
+2178,2012,San Diego Padres,SEP,29,29678.0,Saturday,San Francisco Giants,73,Clear,Night,NO,YES,NO,NO,YES,6794.0,30.0
+2179,2012,San Diego Padres,SEP,30,23385.0,Sunday,San Francisco Giants,76,Clear,Day,NO,NO,NO,NO,,-6293.0,23.0
+2253,2012,San Francisco Giants,SEP,19,28904.0,Wednesday,Colorado Rockies,58,Clear,Night,NO,NO,NO,NO,NO,-299.0,29.0
+2254,2012,San Francisco Giants,SEP,20,28810.0,Thursday,Colorado Rockies,62,Cloudy,Day,NO,NO,NO,NO,YES,-94.0,29.0
+2255,2012,San Francisco Giants,SEP,21,29210.0,Friday,San Diego Padres,56,Cloudy,Night,NO,NO,NO,NO,NO,400.0,29.0
+2256,2012,San Francisco Giants,SEP,22,29693.0,Saturday,San Diego Padres,63,Cloudy,Night,NO,NO,NO,NO,NO,483.0,30.0
+2257,2012,San Francisco Giants,SEP,23,29058.0,Sunday,San Diego Padres,66,Cloudy,Day,NO,NO,NO,NO,YES,-635.0,29.0
+2258,2012,San Francisco Giants,SEP,25,28807.0,Tuesday,Arizona Diamondbacks,54,Cloudy,Night,NO,NO,NO,NO,YES,-251.0,29.0
+2259,2012,San Francisco Giants,SEP,26,29061.0,Wednesday,Arizona Diamondbacks,59,Clear,Night,NO,NO,NO,NO,YES,254.0,29.0
+2260,2012,San Francisco Giants,SEP,27,28790.0,Thursday,Arizona Diamondbacks,66,Cloudy,Day,NO,NO,NO,NO,YES,-271.0,29.0
+2334,2012,St. Louis Cardinals,SEP,19,27343.0,Wednesday,Houston Astros,72,Cloudy,Night,NO,NO,NO,NO,YES,2548.0,27.0
+2335,2012,St. Louis Cardinals,SEP,20,24352.0,Thursday,Houston Astros,76,Cloudy,Day,NO,NO,NO,NO,YES,-2991.0,24.0
+2336,2012,St. Louis Cardinals,SEP,28,27416.0,Friday,Washington Nationals,66,Cloudy,Night,NO,NO,NO,NO,NO,3064.0,27.0
+2337,2012,St. Louis Cardinals,SEP,29,29585.0,Saturday,Washington Nationals,75,Clear,Night,NO,NO,NO,NO,YES,2169.0,30.0
+2338,2012,St. Louis Cardinals,SEP,30,28059.0,Sunday,Washington Nationals,70,Cloudy,Day,NO,NO,NO,NO,YES,-1526.0,28.0
+2339,2012,St. Louis Cardinals,OCT,1,26936.0,Monday,Cincinnati Reds,65,Cloudy,Night,NO,NO,NO,NO,NO,-1123.0,27.0
+2340,2012,St. Louis Cardinals,OCT,2,27751.0,Tuesday,Cincinnati Reds,64,Cloudy,Night,NO,NO,NO,NO,YES,815.0,28.0
+2341,2012,St. Louis Cardinals,OCT,3,29756.0,Wednesday,Cincinnati Reds,68,Cloudy,Night,NO,NO,NO,NO,NO,2005.0,30.0
+2413,2012,Washington Nationals,SEP,20,21251.0,Thursday,Los Angeles Dodgers,68,Clear,Night,NO,NO,NO,NO,NO,2399.0,21.0
+2414,2012,Washington Nationals,SEP,21,21267.0,Friday,Milwaukee Brewers,77,Clear,Night,NO,NO,NO,NO,YES,16.0,21.0
+2415,2012,Washington Nationals,SEP,22,28345.0,Saturday,Milwaukee Brewers,78,Clear,Day,NO,NO,NO,NO,YES,7078.0,28.0
+2416,2012,Washington Nationals,SEP,23,23178.0,Sunday,Milwaukee Brewers,67,Cloudy,Day,NO,NO,NO,NO,YES,-5167.0,23.0
+2417,2012,Washington Nationals,SEP,24,17711.0,Monday,Milwaukee Brewers,66,Cloudy,Day,NO,NO,NO,NO,YES,-5467.0,18.0
+2418,2012,Washington Nationals,OCT,1,24771.0,Monday,Philadelphia Phillies,64,Cloudy,Night,NO,NO,NO,NO,YES,7060.0,25.0
+2419,2012,Washington Nationals,OCT,2,23482.0,Tuesday,Philadelphia Phillies,70,Cloudy,Night,NO,NO,NO,NO,NO,-1289.0,23.0
+2420,2012,Washington Nationals,OCT,3,25952.0,Wednesday,Philadelphia Phillies,76,Cloudy,Day,NO,NO,NO,NO,,2470.0,26.0

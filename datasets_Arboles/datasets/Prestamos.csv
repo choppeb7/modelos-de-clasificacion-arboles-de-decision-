@@ -1,0 +1,15 @@
+ID,Historial_Crediticio,Deuda,Ingresos,Garantia,Clase
+1,Bueno,Baja,Alto,Si,Aprobar
+2,Bueno,Media,Medio,No,Aprobar
+3,Regular,Alta,Bajo,No,Rechazar
+4,Regular,Baja,Alto,Si,Aprobar
+5,Malo,Alta,Bajo,No,Rechazar
+6,Malo,Media,Medio,Si,Rechazar
+7,Regular,Baja,Alto,No,Aprobar
+8,Bueno,Alta,Medio,No,Aprobar
+9,Malo,Media,Bajo,Si,Rechazar
+10,Bueno,Baja,Alto,Si,Aprobar
+11,Regular,Alta,Medio,No,Rechazar
+12,Regular,Media,Alto,Si,Aprobar
+13,Bueno,Media,Medio,No,Aprobar
+14,Malo,Alta,Bajo,No,Rechazar
